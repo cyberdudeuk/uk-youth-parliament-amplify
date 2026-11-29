@@ -1,6 +1,6 @@
 {
  "title": "Go-live readiness",
- "checked": "2026-11-15",
+ "checked": "2026-11-29",
  "review_days": 7,
  "intro": "What must be true before Amplify goes public at UK Parliament Week, what has been tested and how, what is still open and who must act, and the self-routines that keep it right once it is live. Must items block the public launch; Should and Could items do not, but are tracked.",
  "gates": [
