@@ -115,3 +115,7 @@ python3 -m http.server --directory app 8000
 ```sh
 python3 -I tools/check_repo.py
 ```
+
+## Maintainers
+
+One maintainer by design, with AI-assisted upkeep. See [MAINTAINERS.md](MAINTAINERS.md) for how it is kept up and what happens if the maintainer is unavailable.
