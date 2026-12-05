@@ -1,0 +1,32 @@
+# publiccode.yml: machine-readable description for public sector software catalogues.
+# Standard: https://yml.publiccode.tools  Drafted from the launchpad card and CITATION.cff, following the
+# dq-commons pattern. legal.license restates the repository's own licence files; it changes no licence.
+# No email address is given: contact is by the contact form only.
+publiccodeYmlVersion: '0'
+name: 'UK Youth Parliament: Amplify portal'
+url: https://github.com/cyberdudeuk/uk-youth-parliament-amplify
+landingURL: https://cyberdudeuk.github.io/uk-youth-parliament-amplify/
+platforms:
+- web
+categories:
+- online-community
+developmentStatus: development
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: 'A youth voice portal: young people''s issues, a local routes map, and a dated snapshot of a UK Parliament
+      petition.'
+    longDescription: 'A youth voice portal: young people''s issues, a local routes map, and a dated snapshot of a UK Parliament
+      petition. Public and written for young people. It is for: Young people, and those who work with them. Status, as the
+      project states it: Prototype.'
+    documentation: https://cyberdudeuk.github.io/uk-youth-parliament-amplify/
+legal:
+  license: MIT AND CC-BY-4.0
+maintenance:
+  type: community
+  contacts:
+  - name: 'UK Youth Parliament: Amplify portal maintainers (contact form only)'
+localisation:
+  localisationReady: false
+  availableLanguages:
+  - en
