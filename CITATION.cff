@@ -6,6 +6,10 @@ authors:
   - given-names: Emanuel
     family-names: Silva
     orcid: "https://orcid.org/0009-0000-5880-7219"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24321922
+    description: "Concept DOI on Zenodo: resolves to the latest archived release"
 license: MIT
 repository-code: https://github.com/cyberdudeuk/uk-youth-parliament-amplify
 url: https://cyberdudeuk.github.io/uk-youth-parliament-amplify/
