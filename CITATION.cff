@@ -3,8 +3,7 @@ message: If you use UK Youth Parliament, please cite it as below.
 type: software
 title: "UK Youth Parliament: Amplify portal"
 authors:
-  - given-names: Emanuel
-    family-names: Silva
+  - name: cyberdudeuk
     orcid: "https://orcid.org/0009-0000-5880-7219"
 identifiers:
   - type: doi

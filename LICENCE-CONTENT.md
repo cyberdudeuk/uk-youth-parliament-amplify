@@ -7,7 +7,7 @@ https://creativecommons.org/licenses/by/4.0/
 
 Attribution statement:
 
-> Contains material from the UK Youth Parliament: Amplify portal, © Emanuel Silva 2026,
+> Contains material from the UK Youth Parliament: Amplify portal, © cyberdudeuk 2026,
 > licensed under CC BY 4.0.
 
 This is a personal project, not government work, so its own content is not
