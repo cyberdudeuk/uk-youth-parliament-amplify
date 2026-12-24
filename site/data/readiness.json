@@ -1,6 +1,6 @@
 {
  "title": "Go-live readiness",
- "checked": "2026-11-29",
+ "checked": "2026-12-24",
  "review_days": 7,
  "intro": "What must be true before Amplify goes public at UK Parliament Week, what has been tested and how, what is still open and who must act, and the self-routines that keep it right once it is live. Must items block the public launch; Should and Could items do not, but are tracked.",
  "gates": [
@@ -66,7 +66,7 @@
     "C5"
    ],
    "who": "",
-   "note": ""
+   "note": "Ten helplines passed their 30-day review by up to 9 days in December 2026 and were re-checked on 24 December (D49)."
   },
   {
    "id": "G06",
@@ -197,14 +197,14 @@
    "id": "G16",
    "area": "Operations",
    "item": "Weekly upkeep and weekly health checks scheduled, reporting to one place",
-   "status": "Pass",
+   "status": "Partial",
    "moscow": "Must",
    "evidence": [
     "health.yml",
     "upkeep task"
    ],
-   "who": "",
-   "note": ""
+   "who": "Owner",
+   "note": "The weekly health check runs. The upkeep task has opened no pull request since 29 November 2026, so the owner needs to check it is still scheduled (D49)."
   },
   {
    "id": "G17",
@@ -343,7 +343,7 @@
    "cadence": "Mondays 07:23",
    "where": "Scheduled task",
    "moscow": "Must",
-   "status": "Running"
+   "status": "Not running since 29 November 2026"
   },
   {
    "routine": "Staleness",
@@ -469,7 +469,7 @@
    "cadence": "Every Monday",
    "where": ".github/workflows/follow-ups.yml",
    "moscow": "Should",
-   "status": "Set up, runs once merged"
+   "status": "Running"
   },
   {
    "routine": "Issue acknowledgement",

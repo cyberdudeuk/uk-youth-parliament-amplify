@@ -1,6 +1,6 @@
 {
  "title": "Registers",
- "checked": "2026-11-20",
+ "checked": "2026-12-24",
  "defects": [
   {
    "id": "D1",
@@ -385,6 +385,14 @@
    "root_cause": "The design runtime's resource map listed a compiler no screen needed, and the date helper used toLocaleDateString with options, which builds a new formatter each call. Nothing measured where the load time went.",
    "fix": "The compiler is no longer shipped; its slot points at a local stub that throws. Dates and numbers use cached Intl formatters (146 ms to 14 ms, 53 ms to 14 ms).",
    "check": "S24, W7"
+  },
+  {
+   "id": "D49",
+   "found": "2026-12-24",
+   "what": "NHS 111 was listed for the whole UK, but it does not serve Northern Ireland, and no Northern Ireland crisis line was listed. Ten helplines were also up to 9 days past their 30-day review.",
+   "root_cause": "Nothing checked which nations a helpline serves, and the weekly upkeep task stopped opening pull requests after 29 November 2026.",
+   "fix": "NHS 111 now covers England, Scotland and Wales; Lifeline is added for Northern Ireland; every helpline was re-read at its own service or an official page. C7 now fails if Northern Ireland has no 24-hour crisis line of its own, or if NHS 111 is listed for Northern Ireland.",
+   "check": "C7, C3"
   }
  ],
  "open": [

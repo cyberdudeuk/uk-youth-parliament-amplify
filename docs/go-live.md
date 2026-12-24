@@ -4,7 +4,7 @@ Generated from `data/readiness.json` by `tools/make_docs.py`; edit that, not thi
 
 What must be true before Amplify goes public at UK Parliament Week, what has been tested and how, what is still open and who must act, and the self-routines that keep it right once it is live. Must items block the public launch; Should and Could items do not, but are tracked.
 
-**Verdict:** not ready to go public yet: 1 Must gate open (G06).
+**Verdict:** not ready to go public yet: 2 Must gates open (G06, G16).
 
 ## Gates
 
@@ -25,7 +25,7 @@ What must be true before Amplify goes public at UK Parliament Week, what has bee
 | G13 | Privacy and security | Code scanning clean on every change | Should | Pass | CodeQL |  |
 | G14 | Privacy and security | A privacy notice for the research sign-up form | Should | Open |  | Owner (O14) |
 | G15 | Operations | Every build verified, every check vaccinated, defects logged with a check | Must | Pass | S1, S8, S11 |  |
-| G16 | Operations | Weekly upkeep and weekly health checks scheduled, reporting to one place | Must | Pass | health.yml, upkeep task |  |
+| G16 | Operations | Weekly upkeep and weekly health checks scheduled, reporting to one place | Must | Partial | health.yml, upkeep task | Owner |
 | G17 | Operations | Rollback: the previous version is kept and can be restored | Must | Pass | S1 |  |
 | G18 | Operations | Posters and cards print on their own; other screens are not yet print-tested | Could | Partial | W8 | Weekly upkeep |
 | G19 | Governance | The release candidate is reviewed and merged | Must | Pass | PR #5 |  |
@@ -43,7 +43,7 @@ What must be true before Amplify goes public at UK Parliament Week, what has bee
 | Must | Static checks | Self-verification | Repository, site and content rules, each proved by a deliberate break | Every change, in CI | tools/check_repo.py, check_site.py, check_sources.py | Running |
 | Must | Browser checks | Self-testing | Every screen at three widths, axe-core in both themes, tooltips, splash, phone speed | Every change, in CI | tools/check_browser.py | Running |
 | Must | Weekly health | Self-reporting | All checks plus the online link check, reported to one issue | Mondays | .github/workflows/health.yml | Running |
-| Must | Weekly upkeep | Self-updating | Helplines first, then sources past review, new developments, issue triage, a pull request with a report | Mondays 07:23 | Scheduled task | Running |
+| Must | Weekly upkeep | Self-updating | Helplines first, then sources past review, new developments, issue triage, a pull request with a report | Mondays 07:23 | Scheduled task | Not running since 29 November 2026 |
 | Must | Staleness | Self-assessment | Freshness of every source and data file, with 30-day helpline and 90-day source reviews | Live on Portal health | Portal health screen | Running |
 | Must | Defect to check | Self-repair | Every defect gets a root cause, a fix, a check with a negative test and a register entry in one commit | Every defect | data/registers.json | Running |
 | Must | Accessibility baseline | Self-assessment | The design's own axe findings may only shrink | Every change | tools/a11y-baseline.json | Running |
@@ -57,6 +57,6 @@ What must be true before Amplify goes public at UK Parliament Week, what has bee
 | Could | Availability monitoring | Self-reporting | A check that the published portal loads, from outside the build | Daily | Not yet chosen | Not yet |
 | Could | Vendored library watch | Self-updating | Notice when React, Babel, Leaflet or the icons have security releases | Monthly | Not yet chosen | Not yet |
 | Could | Retirement plan | Self-retiring | How the portal is archived or handed over if it stops being maintained | Once, reviewed yearly | docs/maintenance.md | Not yet |
-| Should | Follow-ups due | Self-reporting | Gathers gates not passed, open items, requirements not done, sources and data files due a re-check and dates coming up into one public issue. | Every Monday | .github/workflows/follow-ups.yml | Set up, runs once merged |
+| Should | Follow-ups due | Self-reporting | Gathers gates not passed, open items, requirements not done, sources and data files due a re-check and dates coming up into one public issue. | Every Monday | .github/workflows/follow-ups.yml | Running |
 | Must | Issue acknowledgement | Self-protecting | Thanks each new issue, labels it for triage, gives the helplines and flags anything that looks like an email address or phone number for a person to remove. | On every new issue | .github/workflows/issue-ack.yml | Set up, runs once merged |
 | Must | Vocabulary in step | Self-verification | Fails the build if a release adds a term, tooltip, graph link or version without its glossary entry, or leaves the graph unparseable. | Every change | check_site S16 | Running |
