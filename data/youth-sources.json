@@ -318,10 +318,10 @@
    ],
    "kind": "Helpline",
    "url": "https://www.childline.org.uk/",
-   "what": "Free, confidential support for anyone under 19, by phone, 1-2-1 chat and email, run by the NSPCC. British Sign Language users can reach a counsellor through SignVideo.",
-   "use": "Call, chat or email about anything, at any time.",
+   "what": "Free, confidential support for anyone under 19, by phone, 1-2-1 chat and message, run by the NSPCC. British Sign Language users can reach a counsellor through SignVideo.",
+   "use": "Call or chat at any time. Messages are open 8am to 8pm every day.",
    "provenance": "V",
-   "checked": "2026-11-16",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "0800 1111 · 24 hours",
    "audiences": [
@@ -340,8 +340,8 @@
    "url": "https://www.childline.org.uk/remove/",
    "what": "Childline and the Internet Watch Foundation's tool for under 18s to get a nude image or video of themselves removed.",
    "use": "Use it if an image of you has been shared, or you are worried it will be.",
-   "provenance": "S",
-   "checked": "2026-11-15",
+   "provenance": "V",
+   "checked": "2026-12-24",
    "review_days": 30,
    "audiences": [
     "young",
@@ -360,7 +360,7 @@
    "what": "The National Crime Agency's route for children and parents to report online sexual abuse or grooming.",
    "use": "Report an adult behaving inappropriately towards a child online. Not for bullying.",
    "provenance": "V",
-   "checked": "2026-11-15",
+   "checked": "2026-12-24",
    "review_days": 30,
    "audiences": [
     "young",
@@ -378,8 +378,8 @@
    "url": "https://www.nspcc.org.uk/",
    "what": "Advice for adults worried about a child.",
    "use": "For the adult ally who is worried about a young person.",
-   "provenance": "S",
-   "checked": "2026-11-15",
+   "provenance": "V",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "0808 800 5000 · Mon to Fri, 10am to 4pm",
    "audiences": [
@@ -398,7 +398,7 @@
    "what": "Any age, any problem, free from any phone, open 24 hours. Welsh Language Line 0808 164 0123, every day 7pm to 11pm.",
    "use": "Call any time, day or night.",
    "provenance": "V",
-   "checked": "2026-11-16",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "116 123 · 24 hours",
    "audiences": [
@@ -418,7 +418,7 @@
    "what": "Free 24/7 text support for anyone in the UK.",
    "use": "Text if you would rather not speak to anyone.",
    "provenance": "V",
-   "checked": "2026-11-16",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "Text SHOUT to 85258",
    "audiences": [
@@ -438,7 +438,7 @@
    "what": "Support for under 25s on mental health, money, work and relationships, with 24/7 crisis text support.",
    "use": "Text for urgent support; its old phone helpline has closed.",
    "provenance": "V",
-   "checked": "2026-11-16",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "Text THEMIX to 85258",
    "audiences": [
@@ -454,11 +454,11 @@
     "UK"
    ],
    "kind": "Charity",
-   "url": "https://www.youngminds.org.uk/",
+   "url": "https://www.youngminds.org.uk/parent/parents-helpline/",
    "what": "Youth mental health information, plus a helpline for the adult supporting you. Not a crisis service.",
-   "use": "Point a parent or carer to the Parents Helpline; hours vary week to week.",
+   "use": "Point a parent or carer to the Parents Helpline, Monday to Friday. It closes at 12pm on 24 December 2026 and reopens at 9:30am on 4 January 2027.",
    "provenance": "V",
-   "checked": "2026-11-16",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "Parents Helpline 0808 802 5544",
    "audiences": [
@@ -490,16 +490,38 @@
    "name": "NHS 111",
    "theme": "wellbeing",
    "nations": [
-    "UK"
+    "England",
+    "Scotland",
+    "Wales"
    ],
    "kind": "NHS",
    "url": "https://111.nhs.uk/",
-   "what": "Urgent help when it is not an emergency, including urgent mental health support. In an emergency call 999.",
-   "use": "Use it for urgent mental health support when you cannot wait.",
-   "provenance": "S",
-   "checked": "2026-11-15",
+   "what": "Urgent help when it is not an emergency, including urgent mental health support. In an emergency call 999. In Northern Ireland, call Lifeline instead.",
+   "use": "Call 111 and choose the mental health option (option 2 in Wales) when you cannot wait. The website covers England only.",
+   "provenance": "V",
+   "checked": "2026-12-24",
    "review_days": 30,
    "contact": "111",
+   "audiences": [
+    "young",
+    "parents"
+   ]
+  },
+  {
+   "id": "lifeline",
+   "name": "Lifeline",
+   "theme": "wellbeing",
+   "nations": [
+    "Northern Ireland"
+   ],
+   "kind": "Helpline",
+   "url": "https://www.nidirect.gov.uk/contacts/lifeline",
+   "what": "Northern Ireland's crisis helpline for anyone in distress or despair. Free, confidential and open all day, every day.",
+   "use": "Call any time if you are in crisis, or worried about someone who is. Textphone: 18001 0808 808 8000.",
+   "provenance": "V",
+   "checked": "2026-12-24",
+   "review_days": 30,
+   "contact": "0808 808 8000 · 24 hours",
    "audiences": [
     "young",
     "parents"
@@ -907,16 +929,16 @@
    ],
    "kind": "Advice service",
    "url": "https://www.meiccymru.org/",
-   "what": "The information, advice and advocacy helpline for children and young people in Wales, in Welsh and English.",
-   "use": "Talk to someone in Welsh or English about anything.",
-   "provenance": "K",
-   "checked": "2026-11-15",
+   "what": "The information, advice and advocacy helpline for children and young people aged 25 and under in Wales, in Welsh and English.",
+   "use": "Talk to someone in Welsh or English about anything, by phone, WhatsApp, text or online chat.",
+   "provenance": "V",
+   "checked": "2026-12-24",
    "review_days": 30,
    "audiences": [
     "young",
     "parents"
    ],
-   "note": "A lead from background knowledge until the weekly link check confirms it."
+   "contact": "080880 23456 · 8am to midnight, every day"
   },
   {
    "id": "nidirect-careers",

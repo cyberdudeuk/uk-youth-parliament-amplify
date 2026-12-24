@@ -6,6 +6,14 @@ Generated from `data/changelog.json` by `tools/make_docs.py`. The portal shows t
 
 **Launch at UK Parliament Week 2026.** Public launch planned for the first day of UK Parliament Week (23 to 29 November 2026), subject to the owner's decision to share it.
 
+## 1.0.0-rc.11 · 2026-12-24 · Release candidate
+
+**Helplines re-checked, and a crisis line for Northern Ireland.** Every helpline was checked again before the holidays. Lifeline is added for Northern Ireland, where NHS 111 does not run, and Meic now shows its number and hours.
+
+- **NEW** `sources`: Lifeline: Northern Ireland's free 24-hour crisis line, 0808 808 8000 (D49).
+- **CHANGED** `sources`: NHS 111 now says it covers England, Scotland and Wales, and to choose the mental health option. Childline, Meic and YoungMinds have current contact details and hours.
+- **CHANGED** `golive`: Readiness re-checked. The weekly upkeep gate is now Partial, because the task has opened no pull request since 29 November.
+
 ## 1.0.0-rc.10 · 2026-11-20 · Release candidate
 
 **Compiled at build time, and a totals counter built switched off.** The page no longer ships an in-browser compiler and formats dates and numbers with cached formatters, so it shows its title sooner on low-end phones. A cookie-free totals counter is built, with its data protection impact assessment, and stays off until the owner signs that off.

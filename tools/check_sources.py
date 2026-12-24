@@ -14,7 +14,8 @@ weekly health workflow runs it on GitHub's runners, where the network is open.
       (defects D3 and D4: HOPELINE247 and The Mix's old phone line)
   C5  helplines are re-checked at least every 30 days, and every helpline names how to contact it
   C6  every framework has a known status; every K (background knowledge) entry is covered by an open-register item
-  C7  every nation of the UK has at least one nation-specific source, so coverage is pan-UK, not England by default
+  C7  every nation of the UK has at least one nation-specific source, so coverage is pan-UK, not England by default;
+      Northern Ireland has its own 24-hour crisis line and NHS 111 is not listed there (D49)
   C9  every screen in the drawer has a content-integrity class, Sample, Model and Generated screens say why, and the
       known sample content (the seed pledges, the sample profile) is classified as Sample (owner's rule, 15 Nov 2026:
       flag dummy and synthetic content explicitly)
@@ -111,7 +112,14 @@ def c6(d):
 
 def c7(d):
     have = {n for s in d["youth-sources.json"]["sources"] for n in s["nations"]}
-    return [f"C7 no source is specific to {n}" for n in ("England", "Scotland", "Wales", "Northern Ireland") if n not in have]
+    bad = [f"C7 no source is specific to {n}" for n in ("England", "Scotland", "Wales", "Northern Ireland") if n not in have]
+    # D49: NHS 111 was listed for the whole UK, though it does not serve Northern Ireland, which had no crisis line of its own
+    src = d["youth-sources.json"]["sources"]
+    bad += ["C7 NHS 111 is listed for Northern Ireland, where it does not run" for s in src
+            if s["id"] == "nhs111" and {"UK", "Northern Ireland"} & set(s["nations"])]
+    if not any("Northern Ireland" in s["nations"] and "24 hours" in s.get("contact", "") for s in src):
+        bad.append("C7 no 24-hour crisis line is specific to Northern Ireland")
+    return bad
 
 
 def c9(d, page):
@@ -184,6 +192,8 @@ if __name__ == "__main__":
     x = copy.deepcopy(d); x["safeguards.json"]["frameworks"][0]["status"] = "Fine"; expect("C6", c6(x))
     x = copy.deepcopy(d); x["registers.json"]["open"] = []; expect("C6", c6(x))
     x = copy.deepcopy(d); x["youth-sources.json"]["sources"] = [s for s in x["youth-sources.json"]["sources"] if "Wales" not in s["nations"]]; expect("C7", c7(x))
+    x = copy.deepcopy(d); next(y for y in x["youth-sources.json"]["sources"] if y["id"] == "nhs111")["nations"] = ["UK"]; expect("C7", c7(x))      # D49
+    x = copy.deepcopy(d); x["youth-sources.json"]["sources"] = [s for s in x["youth-sources.json"]["sources"] if s["id"] != "lifeline"]; expect("C7", c7(x))  # D49
     x = copy.deepcopy(d); x["integrity.json"]["screens"] = [y for y in x["integrity.json"]["screens"] if y["screen"] != "pledge"]; expect("C9", c9(x, page))
     x = copy.deepcopy(d); next(y for y in x["integrity.json"]["screens"] if y["screen"] == "prof")["class"] = "Sourced"; expect("C9", c9(x, page))
     sys.exit(1 if fails else 0)
