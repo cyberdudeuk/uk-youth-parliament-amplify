@@ -7,15 +7,15 @@
 <meta name="description" content="An unofficial prototype campaign portal for UK Youth Parliament campaigners: petition 754954 against what it needed, launch windows, coalitions, toolkits and safeguarding.">
 <link rel="icon" href="./art/favicon.svg" type="image/svg+xml">
 <meta name="artefact:id" content="amplify-portal">
-<meta name="artefact:version" content="AMP-20261224-a8d6c7f2">
+<meta name="artefact:version" content="AMP-20261231-61764d17">
 <meta name="artefact:class" content="portal">
-<meta name="artefact:as-of" content="2026-12-24">
-<meta name="artefact:review-date" content="2027-01-23">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Amplify", "identifier": "AMP-20261224-a8d6c7f2", "version": "AMP-20261224-a8d6c7f2", "dateModified": "2026-12-24", "inLanguage": "en-GB", "audience": [{"@type": "PeopleAudience", "suggestedMinAge": 11, "suggestedMaxAge": 25}, {"@type": "Audience", "audienceType": "Parents, carers and guardians"}], "isAccessibleForFree": true, "license": "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/LICENSE", "url": "https://cyberdudeuk.github.io/uk-youth-parliament-amplify/", "codeRepository": "https://github.com/cyberdudeuk/uk-youth-parliament-amplify"}</script>
+<meta name="artefact:as-of" content="2026-12-31">
+<meta name="artefact:review-date" content="2027-01-30">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Amplify", "identifier": "AMP-20261231-61764d17", "version": "AMP-20261231-61764d17", "dateModified": "2026-12-31", "inLanguage": "en-GB", "audience": [{"@type": "PeopleAudience", "suggestedMinAge": 11, "suggestedMaxAge": 25}, {"@type": "Audience", "audienceType": "Parents, carers and guardians"}], "isAccessibleForFree": true, "license": "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/LICENSE", "url": "https://cyberdudeuk.github.io/uk-youth-parliament-amplify/", "codeRepository": "https://github.com/cyberdudeuk/uk-youth-parliament-amplify"}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amplify">
 <meta property="og:title" content="Amplify: youth voice, carried further">
-<meta property="og:description" content="A free, independent and unofficial portal that helps young people across the UK be heard: trusted sources, safe ways to take part and campaign tools. Launches in UK Parliament Week, 23 to 29 November 2026.">
+<meta property="og:description" content="A free, independent and unofficial portal that helps young people across the UK be heard: trusted sources, safe ways to take part and campaign tools.">
 <meta property="og:url" content="https://cyberdudeuk.github.io/uk-youth-parliament-amplify/site/index.html">
 <meta property="og:image" content="https://cyberdudeuk.github.io/uk-youth-parliament-amplify/site/media/campaign/share-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -2797,7 +2797,7 @@
         <div class="amp-screen" style="display: flex; flex-direction: column; gap: 16px;">
           <div>
             <div style="display: flex; align-items: center; gap: 9px; font-family: 'Space Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: oklch(var(--t3) 0.16 70);"><span aria-hidden="true" style="{{ icLaunch }}"></span>Help &amp; get involved</div>
-            <h1 style="margin: 4px 0 6px; font-size: 27px; font-weight: 900; letter-spacing: -0.035em; text-wrap: balance;">Launching at {{ lnName }}</h1>
+            <h1 style="margin: 4px 0 6px; font-size: 27px; font-weight: 900; letter-spacing: -0.035em; text-wrap: balance;">{{ lnHead }}</h1>
             <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgb(var(--ink-rgb) / 0.82); max-width: 68ch;">{{ lnWhy }}</p>
           </div>
           <div class="amp-card" style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; border-radius: 24px; padding: 22px 24px; border: 1px solid oklch(var(--t2) 0.16 70 / 0.55); background: linear-gradient(130deg, oklch(var(--t1) 0.16 70 / 0.24), oklch(var(--t1) 0.16 25 / 0.1));">
@@ -2806,13 +2806,13 @@
               <a href="{{ lnUrl }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; margin-top: 8px;">About UK Parliament Week and its free kits<span aria-hidden="true" style="{{ icExt }}"></span><span class="amp-sr"> (opens in a new tab)</span></a></div>
           </div>
           <section aria-labelledby="amp-plan" style="border: 1px solid rgb(var(--film-rgb) / 0.12); border-radius: 22px; background: rgb(var(--film-rgb) / 0.04); padding: 20px 22px;">
-            <h2 id="amp-plan" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">The launch plan</h2>
+            <h2 id="amp-plan" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">{{ lnPlanHead }}</h2>
             <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px;">
               <sc-for list="{{ lnPlan }}" as="p" hint-placeholder-count="4"><li style="display: grid; grid-template-columns: minmax(120px, 170px) minmax(0, 1fr); gap: 12px; font-size: 13.5px; line-height: 1.5;"><span style="font-weight: 800; color: oklch(var(--t4) 0.14 70);">{{ p.when }}</span><span>{{ p.what }}</span></li></sc-for>
             </ol>
           </section>
           <section aria-labelledby="amp-acts">
-            <h2 id="amp-acts" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">Activities for schools and youth groups during the week</h2>
+            <h2 id="amp-acts" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">Activities for schools and youth groups</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 14px;">
               <sc-for list="{{ lnActs }}" as="a" hint-placeholder-count="4">
                 <div class="amp-card" style="border: 1px solid rgb(var(--film-rgb) / 0.12); border-radius: 22px; background: rgb(var(--film-rgb) / 0.04); padding: 20px 22px; display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 15.5px; font-weight: 800;">{{ a.title }}</h3><p style="margin: 0; font-size: 13.5px; line-height: 1.55;">{{ a.what }}</p><div style="margin-top: auto;"><button type="button" onClick="{{ a.go }}" style="display: inline-flex; align-items: center; gap: 7px; min-height: 40px; border-radius: 999px; padding: 8px 16px; font-size: 13.5px; font-weight: 700; cursor: pointer; border: 1px solid oklch(var(--t2) 0.16 145 / 0.7); background: transparent; color: rgb(var(--ink-rgb) / 0.9);">{{ a.cta }}</button></div></div>
@@ -2821,7 +2821,7 @@
           </section>
 <section aria-label="Put UK Parliament Week in your calendar or share it" style="border: 1px solid rgb(var(--film-rgb) / 0.12); border-radius: 22px; background: rgb(var(--film-rgb) / 0.04); padding: 20px 22px;">
               <h2 style="margin: 0 0 6px; font-size: 16px; font-weight: 800;">Put UK Parliament Week in your calendar or share it</h2>
-              <p style="margin: 0 0 12px; font-size: 12.5px; line-height: 1.55; color: rgb(var(--ink-rgb) / 0.8);">These open another service only when you choose one. Each has its own terms, privacy rules and minimum age; social media and messaging apps are for adults and allies sharing on a young person's behalf, especially under 16s from spring 2027.</p>
+              <p style="margin: 0 0 12px; font-size: 12.5px; line-height: 1.55; color: rgb(var(--ink-rgb) / 0.8);">These open another service only when you choose one. Each has its own terms, privacy rules and minimum age; social media and messaging apps are for adults and allies sharing on a young person's behalf, especially under 16s from 26 May 2027.</p>
               <div style="display: flex; flex-wrap: wrap; gap: 8px;">
                 <sc-for list="{{ shareLaunch }}" as="x" hint-placeholder-count="5"><a href="{{ x.href }}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border-radius: 999px; padding: 8px 14px; border: 1px solid rgb(var(--film-rgb) / 0.2); font-size: 13px; font-weight: 700;">{{ x.label }}<span aria-hidden="true" style="{{ icExt }}"></span><span class="amp-sr"> (opens in a new tab)</span></a></sc-for>
                 <button type="button" onClick="{{ copyLink }}" style="min-height: 40px; border-radius: 999px; padding: 8px 14px; border: 1px solid oklch(var(--t2) 0.16 145 / 0.7); background: transparent; color: rgb(var(--ink-rgb)); font-size: 13px; font-weight: 700; cursor: pointer;">{{ copyLinkLabel }}</button>
@@ -2852,7 +2852,7 @@
           </div>
           <section aria-label="Share Amplify into your tools" style="border: 1px solid rgb(var(--film-rgb) / 0.12); border-radius: 22px; background: rgb(var(--film-rgb) / 0.04); padding: 20px 22px;">
               <h2 style="margin: 0 0 6px; font-size: 16px; font-weight: 800;">Share Amplify into your tools</h2>
-              <p style="margin: 0 0 12px; font-size: 12.5px; line-height: 1.55; color: rgb(var(--ink-rgb) / 0.8);">These open another service only when you choose one. Each has its own terms, privacy rules and minimum age; social media and messaging apps are for adults and allies sharing on a young person's behalf, especially under 16s from spring 2027.</p>
+              <p style="margin: 0 0 12px; font-size: 12.5px; line-height: 1.55; color: rgb(var(--ink-rgb) / 0.8);">These open another service only when you choose one. Each has its own terms, privacy rules and minimum age; social media and messaging apps are for adults and allies sharing on a young person's behalf, especially under 16s from 26 May 2027.</p>
               <div style="display: flex; flex-wrap: wrap; gap: 8px;">
                 <sc-for list="{{ sharePortal }}" as="x" hint-placeholder-count="5"><a href="{{ x.href }}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border-radius: 999px; padding: 8px 14px; border: 1px solid rgb(var(--film-rgb) / 0.2); font-size: 13px; font-weight: 700;">{{ x.label }}<span aria-hidden="true" style="{{ icExt }}"></span><span class="amp-sr"> (opens in a new tab)</span></a></sc-for>
                 <button type="button" onClick="{{ copyLink }}" style="min-height: 40px; border-radius: 999px; padding: 8px 14px; border: 1px solid oklch(var(--t2) 0.16 145 / 0.7); background: transparent; color: rgb(var(--ink-rgb)); font-size: 13px; font-weight: 700; cursor: pointer;">{{ copyLinkLabel }}</button>
@@ -3596,8 +3596,8 @@
       <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Designed in Claude Design and built with Claude, Anthropic&rsquo;s AI model. AI-made content can contain mistakes: check the linked source before you rely on a figure.</p>
       <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">No sign-in, no cookies, no analytics. Settings and any pledges you add are kept in this browser only and are never sent. Every font, script and icon is served by the portal itself. Links to other sites, and the share and calendar buttons, contact those services only when you choose them, under their own terms and age rules.</p>
       <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">The copilot answers only where a live model connection is available; elsewhere it says so rather than guessing.</p></section><section style="display: flex; flex-direction: column; gap: 8px; min-width: 0;"><h2 style="margin: 0; font-family: 'Space Mono', monospace; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--ink-rgb) / 0.72);">Transparency</h2>
-      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Build <span style="font-family: 'Space Mono', monospace;">AMP-20261224-a8d6c7f2</span>, built 24 December 2026 from the design project&rsquo;s source files; every transform from design to page is listed in <span style="font-family: 'Space Mono', monospace;">build.json</span>.</p>
-      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Next review due 23 January 2027. How the portal is checking itself right now: <a href="#health">Portal health</a>. Who it is for and the safeguards it follows: <a href="#trust">Safeguards &amp; audiences</a>.</p>
+      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Build <span style="font-family: 'Space Mono', monospace;">AMP-20261231-61764d17</span>, built 31 December 2026 from the design project&rsquo;s source files; every transform from design to page is listed in <span style="font-family: 'Space Mono', monospace;">build.json</span>.</p>
+      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Next review due 30 January 2027. How the portal is checking itself right now: <a href="#health">Portal health</a>. Who it is for and the safeguards it follows: <a href="#trust">Safeguards &amp; audiences</a>.</p>
       <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Source, checks and history: <a href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify" target="_blank" rel="noopener">github.com/cyberdudeuk/uk-youth-parliament-amplify</a>. Code: MIT. Written content: see the repository&rsquo;s content licence.</p>
       <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Contains Parliamentary information licensed under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener">Open Parliament Licence v3.0</a>.</p></section><section style="display: flex; flex-direction: column; gap: 8px; min-width: 0;"><h2 style="margin: 0; font-family: 'Space Mono', monospace; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--ink-rgb) / 0.72);">Contact</h2>
       <p style="margin: 0; font-size: 13px; line-height: 1.6; color: rgb(var(--ink-rgb) / 0.8);">Questions, corrections and suggestions go through the <a href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify/issues/new?template=contact.yml" target="_blank" rel="noopener">contact form</a>.</p>
@@ -3607,8 +3607,8 @@
     </div>
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 22px; padding-top: 18px; border-top: 1px solid rgb(var(--film-rgb) / 0.11);">
         <img src="./art/qr.svg" width="76" height="76" alt="QR code linking to the portal's source repository on GitHub" style="display: block; border-radius: 8px; background: #fff; padding: 4px;" />
-        <img src="./art/barcode.svg" width="190" height="56" alt="Barcode of build AMP-20261224-a8d6c7f2" style="display: block; border-radius: 6px; background: #fff; padding: 4px 6px;" />
-        <p style="margin: 0; flex: 1 1 240px; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--ink-rgb) / 0.66); line-height: 1.8; letter-spacing: 0.08em;">Colophon &middot; Amplify &middot; set in Chivo, Space Mono and Atkinson Hyperlegible &middot; six primitives, four cornerstones &middot; build AMP-20261224-a8d6c7f2</p>
+        <img src="./art/barcode.svg" width="190" height="56" alt="Barcode of build AMP-20261231-61764d17" style="display: block; border-radius: 6px; background: #fff; padding: 4px 6px;" />
+        <p style="margin: 0; flex: 1 1 240px; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--ink-rgb) / 0.66); line-height: 1.8; letter-spacing: 0.08em;">Colophon &middot; Amplify &middot; set in Chivo, Space Mono and Atkinson Hyperlegible &middot; six primitives, four cornerstones &middot; build AMP-20261231-61764d17</p>
       </div>
   </footer>
 </div>
@@ -3923,7 +3923,7 @@ class Component extends DCLogic {
     // launch countdown
     const start = ln.event.start ? Date.parse(ln.event.start + "T00:00:00Z") : NaN, end = ln.event.end ? Date.parse(ln.event.end + "T23:59:59Z") : NaN, now = Date.now();
     const daysTo = isNaN(start) ? null : Math.ceil((start - now) / 864e5);
-    const lnState = isNaN(start) ? "" : now < start ? (daysTo === 1 ? "1 day to go" : daysTo + " days to go") : now <= end ? "Happening this week" : "Launched";
+    const lnState = isNaN(start) ? "" : now < start ? (daysTo === 1 ? "1 day to go" : daysTo + " days to go") : now <= end ? "Happening this week" : ln.event.after || "Finished";
     return {
       sHome: s.screen === "home", hmWhat: hm.what || "", hmFor: hm.for || "", hmSteps: (hm.steps || []).map((x, i) => ({ t: x.t, d: x.d, n: String(i + 1) })),
       hmTiles: (hm.tiles || []).map((x) => ({ label: label(x.id), d: x.d, go: () => this.setState({ screen: x.id }), icon: this.ampIcon(({ hub: "megaphone", sources: "book-open-check", care: "heart-handshake", help: "compass", trust: "shield-check", feedback: "messages-square", latest: "newspaper", about: "info" })[x.id] || "layers", "oklch(var(--t3) 0.16 175)", 24) })),
@@ -3955,7 +3955,7 @@ class Component extends DCLogic {
       hpQuick: hp.quickstart.map((t, i) => ({ t, n: String(i + 1) })), hpManual: hp.manual, hpAdopt: hp.adoption.map((a) => ({ who: a.who, steps: a.steps.map((t) => ({ t })) })),
       hpTut: hp.tutorials.map((t) => ({ title: t.title, steps: t.steps.map((x, i) => ({ t: x, n: String(i + 1) })), go: () => this.setState({ screen: t.screen }), cta: "Start on " + label(t.screen) })),
       hpTours: Object.keys(this.TOURS).map((k) => ({ label: this.TOURS[k].label, meta: this.TOURS[k].steps.length + " steps", go: () => this.setState({ tour: k, screen: this.TOURS[k].steps[0][0], tourAt: 0 }) })),
-      lnName: ln.event.name || "UK Parliament Week", lnDates: ln.event.start ? this.ampDate(ln.event.start) + " to " + this.ampDate(ln.event.end) : "", lnState, lnUrl: ln.event.url || "#",
+      lnHead: isNaN(end) || now <= end ? "Launching at " + (ln.event.name || "UK Parliament Week") : "UK Parliament Week and Amplify", lnPlanHead: isNaN(end) || now <= end ? "The launch plan" : "What happened, and what is next", lnName: ln.event.name || "UK Parliament Week", lnDates: ln.event.start ? this.ampDate(ln.event.start) + " to " + this.ampDate(ln.event.end) : "", lnState, lnUrl: ln.event.url || "#",
       lnWhy: ln.why || "", lnNote: ln.note || "", lnPlan: ln.plan, lnActs: ln.activities.map((a) => ({ title: a.title, what: a.what, go: () => this.setState({ screen: a.screen }), cta: "Open " + label(a.screen) })),
       lnDays: daysTo !== null && daysTo > 0 ? String(daysTo) : "0", lnShowDays: daysTo !== null && daysTo > 0,
       lnHubShow: s.screen === "hub" && !!ln.event.start && now <= end, goLaunch: () => this.setState({ screen: "launch" }),
@@ -5197,7 +5197,7 @@ class Component extends DCLogic {
     makeyourmark: { name: "Make Your Mark", shape: "dot", hue: 175, url: "https://nya.org.uk/ukyp/", urlLabel: "UK Youth Parliament", def: "The UK's largest youth ballot, which chooses the issues the UK Youth Parliament debates.", also: "the youth ballot; MYM", edges: ["ukyp", "manifesto"] },
     safeguarding: { name: "Safeguarding", shape: "dia", hue: 25, url: "https://nya.org.uk/safeguarding-hub/", urlLabel: "NYA safeguarding hub", def: "Protecting children and young people from harm, and acting when you are worried about someone.", also: "child protection; keeping young people safe", edges: ["nya", "dbs", "osa"] },
     dbs: { name: "Background check", shape: "bar", hue: 25, url: "https://www.gov.uk/government/organisations/disclosure-and-barring-service", urlLabel: "Disclosure and Barring Service", def: "A criminal record check for adults working with young people: DBS in England and Wales, PVG in Scotland and AccessNI in Northern Ireland.", also: "DBS check; PVG scheme; AccessNI; vetting", edges: ["safeguarding"] },
-    osa: { name: "Online Safety Act", shape: "sq", hue: 25, url: "https://www.gov.uk/government/collections/online-safety-act", urlLabel: "Online Safety Act collection", def: "The law requiring online services to protect children, including checking ages for some content. Further rules for under 16s on social media are due to apply from spring 2027.", also: "online safety rules; under-16 social media ban", edges: ["agecheck", "safeguarding", "ailiteracy"] },
+    osa: { name: "Online Safety Act", shape: "sq", hue: 25, url: "https://www.gov.uk/government/collections/online-safety-act", urlLabel: "Online Safety Act collection", def: "The law requiring online services to protect children, including checking ages for some content. Further rules for under 16s on social media are due to apply from 26 May 2027, if Parliament approves them.", also: "online safety rules; under-16 social media ban", edges: ["agecheck", "safeguarding", "ailiteracy"] },
     agecheck: { name: "Age assurance", shape: "bar", hue: 25, url: "https://www.gov.uk/government/collections/online-safety-act", urlLabel: "Online Safety Act collection", def: "Ways online services check a user's age, required for some content under the Online Safety Act.", also: "age verification; age checks; age estimation", edges: ["osa"] },
     provenance: { name: "Provenance", shape: "ring", hue: 145, url: "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md", urlLabel: "Amplify glossary", def: "Where a fact came from. On Amplify, V means verified against the source, S means found by search, and K means a lead still to confirm.", also: "source label; V, S and K", edges: ["moscow", "ci"] },
     moscow: { name: "MoSCoW", shape: "bar", hue: 70, url: "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md", urlLabel: "Amplify glossary", def: "A way to prioritise: Must have, Should have, Could have, Won't have this time.", also: "prioritisation; must, should, could, won't", edges: ["backlog", "roadmap"] },
@@ -5208,7 +5208,7 @@ class Component extends DCLogic {
     devops: { name: "DevOps", shape: "tri", hue: 300, url: "https://ddat-capability-framework.service.gov.uk/", urlLabel: "Government digital and data roles", def: "Building, testing, releasing and running software together, with automation, so changes are small, safe and frequent.", also: "development and operations; delivery pipeline", edges: ["ci", "ddat"] },
     wcag: { name: "WCAG 2.2 AA", shape: "ring", hue: 145, url: "https://www.w3.org/TR/WCAG22/", urlLabel: "WCAG 2.2", def: "The international accessibility standard Amplify aims to meet, so disabled people can use it.", also: "Web Content Accessibility Guidelines; accessibility standard", edges: ["bsl", "ucd"] },
     bsl: { name: "BSL and ISL", shape: "dot", hue: 145, url: "https://www.legislation.gov.uk/ukpga/2022/34", urlLabel: "British Sign Language Act 2022", def: "British Sign Language and Irish Sign Language, both recognised in law in the UK.", also: "sign language; British Sign Language; Irish Sign Language", edges: ["devo", "wcag"] },
-    ukpw: { name: "UK Parliament Week", shape: "dot", hue: 70, url: "https://learning.parliament.uk/en/uk-parliament-week/", urlLabel: "UK Parliament Week", def: "An annual week of events about democracy for young people across the UK. Amplify launches during it, 23 to 29 November 2026.", also: "UKPW; Parliament Week", edges: ["commons", "ukyp"] },
+    ukpw: { name: "UK Parliament Week", shape: "dot", hue: 70, url: "https://learning.parliament.uk/en/uk-parliament-week/", urlLabel: "UK Parliament Week", def: "An annual week of events about democracy for young people across the UK. The next one is 22 to 28 November 2027.", also: "UKPW; Parliament Week", edges: ["commons", "ukyp"] },
     rc: { name: "Release candidate", shape: "bar", hue: 70, url: "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md", urlLabel: "Amplify glossary", def: "A version that is ready to test but not yet launched.", also: "RC; pre-release; beta", edges: ["roadmap", "ci"] },
     ucd: { name: "User-centred design", shape: "dia", hue: 175, url: "https://www.gov.uk/service-manual/user-research", urlLabel: "GOV.UK Service Manual: user research", def: "Designing around the real needs of the people who use a service, found through research and tested with them.", also: "UCD; human-centred design; service design", edges: ["persona", "journey", "research"] },
     persona: { name: "Persona", shape: "dot", hue: 175, url: "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md", urlLabel: "Amplify glossary", def: "A short portrait of a kind of user, with their goals, needs and pain points. Amplify's are proto-personas until research tests them.", also: "proto-persona; user profile", edges: ["ucd", "userstory"] },
@@ -5301,7 +5301,7 @@ class Component extends DCLogic {
         ,
         ["Safeguarding", "Protecting children and young people from harm, and acting when you are worried about someone.", 25, "https://nya.org.uk/safeguarding-hub/"],
         ["Background check", "A criminal record check for adults working with young people: DBS in England and Wales, PVG in Scotland and AccessNI in Northern Ireland.", 25, "https://www.gov.uk/government/organisations/disclosure-and-barring-service"],
-        ["Online Safety Act", "The law requiring online services to protect children, including checking ages for some content. Further rules for under 16s on social media are due to apply from spring 2027.", 25, "https://www.gov.uk/government/collections/online-safety-act"],
+        ["Online Safety Act", "The law requiring online services to protect children, including checking ages for some content. Further rules for under 16s on social media are due to apply from 26 May 2027, if Parliament approves them.", 25, "https://www.gov.uk/government/collections/online-safety-act"],
         ["Age assurance", "Ways online services check a user's age, required for some content under the Online Safety Act.", 25, "https://www.gov.uk/government/collections/online-safety-act"],
         ["Provenance", "Where a fact came from. On Amplify, V means verified against the source, S means found by search, and K means a lead still to confirm.", 145, "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md"],
         ["MoSCoW", "A way to prioritise: Must have, Should have, Could have, Won't have this time.", 70, "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md"],
@@ -5312,7 +5312,7 @@ class Component extends DCLogic {
         ["DevOps", "Building, testing, releasing and running software together, with automation, so changes are small, safe and frequent.", 300, "https://ddat-capability-framework.service.gov.uk/"],
         ["WCAG 2.2 AA", "The international accessibility standard Amplify aims to meet, so disabled people can use it.", 145, "https://www.w3.org/TR/WCAG22/"],
         ["BSL and ISL", "British Sign Language and Irish Sign Language, both recognised in law in the UK.", 145, "https://www.legislation.gov.uk/ukpga/2022/34"],
-        ["UK Parliament Week", "An annual week of events about democracy for young people across the UK. Amplify launches during it, 23 to 29 November 2026.", 70, "https://learning.parliament.uk/en/uk-parliament-week/"],
+        ["UK Parliament Week", "An annual week of events about democracy for young people across the UK. The next one is 22 to 28 November 2027.", 70, "https://learning.parliament.uk/en/uk-parliament-week/"],
         ["Release candidate", "A version that is ready to test but not yet launched.", 70, "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md"],
         ["User-centred design", "Designing around the real needs of the people who use a service, found through research and tested with them.", 175, "https://www.gov.uk/service-manual/user-research"],
         ["Persona", "A short portrait of a kind of user, with their goals, needs and pain points. Amplify's are proto-personas until research tests them.", 175, "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md"],
@@ -5495,7 +5495,7 @@ class Component extends DCLogic {
     ]],
     ["Sources & updates", [
       ["sources", "Trusted sources", "sq", 215, 84, "NEW", "trusted sources directory official government parliament regulator charity helpline commissioner parents carers allies nation Scotland Wales Northern Ireland England filter verified"],
-      ["latest", "What's new", "bar", 70, 15, "NEW", "latest news updates changes votes at 16 bill minimum wage NEET social media ban strategy helpline closed"],
+      ["latest", "What's new", "bar", 70, 19, "NEW", "latest news updates changes votes at 16 bill minimum wage NEET social media ban strategy helpline closed"],
       ["changes", "Release log", "bar", 145, 3, "NEW", "release log changelog changes new updated version history what changed"],
       ["trust", "Safeguards & audiences", "dia", 25, 5, "NEW", "safeguards frameworks Children's code ICO Online Safety Act Ofcom parents carers guardians parental responsibility audiences DEI inclusion every voice UCD Lundy"],
       ["health", "Portal health", "ring", 145, 4, "NEW", "health self check freshness staleness provenance checks defects open register status"],

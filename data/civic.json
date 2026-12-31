@@ -1,6 +1,6 @@
 {
  "title": "Every way to take part",
- "checked": "2026-11-17",
+ "checked": "2026-12-31",
  "review_days": 30,
  "rule": "Every fact on this screen names a source in this file. Official means checked on a government, Parliament, regulator or council page; Secondary means a reputable secondary source, labelled as such. Ages and rules differ between the four nations, so every age-related fact says where it applies. Amplify's notes are marked as such.",
  "lede": "The political and civic routes open to young people, by age and by nation: registering and voting, standing and serving, getting your view to MPs, peers, committees and government, how laws are made, and taking part in civic life. Where another Amplify screen or the organisation that runs a route already explains it, this screen points there instead of repeating it.",
@@ -290,7 +290,7 @@
    "label": "UK Parliament Bills: Representation of the People Bill, stages in both Houses",
    "url": "https://bills.parliament.uk/bills/4080",
    "provenance": "V",
-   "checked": "2026-11-17"
+   "checked": "2026-12-31"
   },
   {
    "id": "darlington",
@@ -318,7 +318,7 @@
    "label": "Wikipedia: 2027 United Kingdom local elections",
    "url": "https://en.wikipedia.org/wiki/2027_United_Kingdom_local_elections",
    "provenance": "S",
-   "checked": "2026-11-17"
+   "checked": "2026-12-31"
   },
   {
    "id": "niae2027",
@@ -508,6 +508,13 @@
    "url": "https://www.gov.uk/guidance/civil-service-fast-track-apprenticeship-who-can-apply",
    "provenance": "V",
    "checked": "2026-11-17"
+  },
+  {
+   "id": "ecrop",
+   "label": "Electoral Commission briefing, 17 March 2026: votes at 16 will not be in place for the 2027 Northern Ireland elections",
+   "url": "https://www.electoralcommission.org.uk/news-and-views/our-work-uk-parliament/parliamentary-briefings/parliamentary-briefing-representation-people-bill-part-1-young-voters-committee-stage-hoc",
+   "provenance": "S",
+   "checked": "2026-12-31"
   }
  ],
  "tabs": [
@@ -770,7 +777,7 @@
      "Yes, a long-standing requirement"
     ]
    ],
-   "note": "The Representation of the People Bill, in the House of Lords at committee stage in November 2026, would lower the UK Parliament voting age to 16. Until it becomes law, the ages above stand.",
+   "note": "The Representation of the People Bill, which finished committee stage in the House of Lords in December 2026, would lower the UK Parliament voting age to 16. Until it becomes law, the ages above stand.",
    "src": [
     "govreg",
     "saa",
@@ -1145,7 +1152,7 @@
    "tab": "elect",
    "type": "cards",
    "h": "Elections coming up",
-   "intro": "Dates as published by councils and the Electoral Commission's partners on 17 November 2026. By-elections can be called at any time. This list is rechecked on the monthly content run.",
+   "intro": "Dates as published by councils and reference sources, rechecked on 31 December 2026. By-elections can be called at any time. This list is rechecked on the monthly content run.",
    "items": [
     {
      "t": "Council elections, Thursday 6 May 2027",
@@ -1158,10 +1165,11 @@
     },
     {
      "t": "Northern Ireland Assembly and councils, May 2027",
-     "d": "The next Assembly election is due on or before 6 May 2027, with council elections expected the same month. In Northern Ireland the voting age is 18 for everything.",
+     "d": "The next Assembly election is due on or before 6 May 2027, with council elections expected the same month. In Northern Ireland the voting age is 18 for everything, and the Electoral Commission says votes at 16 will not be in place for these elections.",
      "src": [
       "niae2027",
-      "wiki2027"
+      "wiki2027",
+      "ecrop"
      ]
     },
     {

@@ -1,6 +1,6 @@
 {
  "title": "Inside Parliament",
- "checked": "2026-11-17",
+ "checked": "2026-12-31",
  "review_days": 30,
  "rule": "Every fact on the Inside Parliament screen names a source in this file. V means checked on the official page itself; S means taken from a reputable secondary source and labelled as such. Roles are described, not named: who holds each role changes, so every role links to the official page that says who holds it now. Nothing here comes from private or internal briefings.",
  "lede": "How Parliament actually runs: its year, its week and its day, what a Member of Youth Parliament, an MP and a peer each do with their time, who keeps the place working, the building itself, and who changes the rules. Written for young people; it points to UK Youth Parliament and UK Parliament pages rather than repeating them.",
@@ -45,7 +45,7 @@
    "label": "Lords Library: House of Lords sitting times and the 2026 consultation",
    "url": "https://lordslibrary.parliament.uk/?p=29253",
    "provenance": "V",
-   "checked": "2026-11-17"
+   "checked": "2026-12-31"
   },
   {
    "id": "leadercommons",
@@ -290,7 +290,7 @@
    "label": "UK Parliament Bills: the Representation of the People Bill's stages in both Houses",
    "url": "https://bills.parliament.uk/bills/4080",
    "provenance": "V",
-   "checked": "2026-11-17"
+   "checked": "2026-12-31"
   }
  ],
  "tabs": [

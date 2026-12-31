@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
   <title>Amplify: what's new</title>
   <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#feed</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <link rel="alternate" href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify"/>
   <author><name>Amplify (independent, unofficial)</name></author>
   <subtitle>Youth voice news and Amplify releases. Generated from data/latest.json and data/changelog.json.</subtitle>
+  <entry>
+    <title>Amplify 1.0.0-rc.12: Content brought up to date for the new year</title>
+    <link href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/CHANGELOG.md"/>
+    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#release-1.0.0-rc.12</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>The votes at 16 Bill, the under-16 social media rules, the latest NEET figures and the final report on young people and work are all up to date, and nothing that has finished is shown as still to come.</summary>
+  </entry>
   <entry>
     <title>Amplify 1.0.0-rc.11: Helplines re-checked, and a crisis line for Northern Ireland</title>
     <link href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/CHANGELOG.md"/>
@@ -14,18 +21,39 @@
     <summary>Every helpline was checked again before the holidays. Lifeline is added for Northern Ireland, where NHS 111 does not run, and Meic now shows its number and hours.</summary>
   </entry>
   <entry>
-    <title>UK Parliament Week, 23 to 29 November 2026</title>
-    <link href="https://learning.parliament.uk/en/uk-parliament-week/"/>
-    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-11-23-voice</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <summary>Parliament's annual week of democracy activity, with free kits for schools, youth groups and adults. Amplify plans to launch on its first day. Source: UK Parliament Education.</summary>
+    <title>Votes at 16 Bill finishes Lords committee stage</title>
+    <link href="https://bills.parliament.uk/bills/4080/stages"/>
+    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-12-16-law</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Peers finished checking the Representation of the People Bill line by line on 16 December 2026. Report stage in the Lords is next, with no date announced yet. It is not yet law, so the voting age for UK Parliament elections is still 18. Source: UK Parliament, Bills (next stage); committee end date from Parallel Parliament's sitting list.</summary>
   </entry>
   <entry>
-    <title>Amplify 1.0.0: Launch at UK Parliament Week 2026</title>
+    <title>Rules to raise the social media age to 16 laid in Parliament</title>
+    <link href="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"/>
+    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-12-08-safety</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>The Government laid regulations that would stop under 16s from holding accounts on social media services from 26 May 2027, with stronger age checks. Both Houses still have to approve them. Under 16s will still be able to use educational, music and messaging apps. Campaigners under 16 should plan to work through MYPs, school councils and adult allies. Source: GOV.UK, Department for Digital, Culture, Media and Sport.</summary>
+  </entry>
+  <entry>
+    <title>959,000 young people not earning or learning</title>
+    <link href="https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026"/>
+    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-11-26-data</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>The ONS estimates that 959,000 16 to 24 year olds (12.7%) were NEET in July to September 2026: 22,000 fewer than the quarter before, but 17,000 more than a year earlier. It is a survey estimate, so short-term changes need care. Source: Office for National Statistics.</summary>
+  </entry>
+  <entry>
+    <title>UK Parliament Week, 23 to 29 November 2026</title>
+    <link href="https://www.ukparliamentweek.org/en/"/>
+    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-11-23-voice</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Parliament's annual week of democracy activity, with free kits for schools, youth groups and adults. The next one is 22 to 28 November 2027. Source: UK Parliament Week.</summary>
+  </entry>
+  <entry>
+    <title>Amplify 1.0.0: Version 1.0.0</title>
     <link href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/CHANGELOG.md"/>
     <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#release-1.0.0</id>
     <updated>2026-11-23T00:00:00Z</updated>
-    <summary>Public launch planned for the first day of UK Parliament Week (23 to 29 November 2026), subject to the owner's decision to share it.</summary>
+    <summary>Planned for UK Parliament Week 2026. Amplify opened to the public as a release candidate instead; the owner decides when it becomes 1.0.0.</summary>
   </entry>
   <entry>
     <title>Amplify 1.0.0-rc.10: Compiled at build time, and a totals counter built switched off</title>
@@ -33,6 +61,13 @@
     <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#release-1.0.0-rc.10</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <summary>The page no longer ships an in-browser compiler and formats dates and numbers with cached formatters, so it shows its title sooner on low-end phones. A cookie-free totals counter is built, with its data protection impact assessment, and stays off until the owner signs that off.</summary>
+  </entry>
+  <entry>
+    <title>Final report on young people and work published</title>
+    <link href="https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/hcws479"/>
+    <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-11-17-strategy</id>
+    <updated>2026-11-17T00:00:00Z</updated>
+    <summary>Alan Milburn's review published its final report. The Government said it will offer every young person at risk of being NEET a route into education, training or work, and publish detailed proposals in a White Paper in early 2027. Source: UK Parliament, written statement HCWS479.</summary>
   </entry>
   <entry>
     <title>Amplify 1.0.0-rc.9: One front door, and the participation gaps filled</title>
@@ -109,14 +144,14 @@
     <link href="https://assets.publishing.service.gov.uk/media/6a16f4f0c7335e2ca6daabf3/young-people-and-work-interim-report-large-print.pdf"/>
     <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-11-03-data</id>
     <updated>2026-11-03T00:00:00Z</updated>
-    <summary>A review of young people and work commissioned by the Work and Pensions Secretary (the Milburn review) published its interim report in May 2026: nearly one million 16 to 24 year olds in the UK are NEET, 957,000 at the end of 2025. MPs debated it in Westminster Hall on 3 November 2026. The final report is due later in 2026. Source: Young People and Work interim report (GOV.UK); Hansard.</summary>
+    <summary>A review of young people and work commissioned by the Work and Pensions Secretary (the Milburn review) published its interim report in May 2026. MPs debated it in Westminster Hall on 3 November 2026. The final report followed on 17 November. Source: Young People and Work interim report (GOV.UK); Hansard.</summary>
   </entry>
   <entry>
     <title>Votes at 16 Bill reaches Lords committee stage</title>
     <link href="https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-2-november-2026"/>
     <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-11-02-law</id>
     <updated>2026-11-02T00:00:00Z</updated>
-    <summary>The House of Lords began its Committee of the Whole House on the Representation of the People Bill on 2 November 2026, with a second day on 4 November and six days provisionally allocated. Peers can now propose changes line by line. It is not yet law. Source: Hansard Society, Parliament Matters Bulletin; confirm each stage on Parliament's bill page.</summary>
+    <summary>The House of Lords began line-by-line scrutiny of the Representation of the People Bill on 2 November 2026. It finished this stage on 16 December. Source: Hansard Society, Parliament Matters Bulletin; confirm each stage on Parliament's bill page.</summary>
   </entry>
   <entry>
     <title>April 2027 minimum wage rates announced</title>
@@ -144,7 +179,7 @@
     <link href="https://youthfuturesfoundation.org/"/>
     <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-08-27-data</id>
     <updated>2026-08-27T00:00:00Z</updated>
-    <summary>Official estimates show around 981,000 16 to 24 year olds were NEET in April to June 2026, down from 1,012,000 in January to March, the highest since 2013. Source: Office for National Statistics, via Youth Futures Foundation.</summary>
+    <summary>Official estimates show around 981,000 16 to 24 year olds were NEET in April to June 2026, down from 1,012,000 in January to March, the highest since 2013. A newer estimate came out on 26 November 2026. Source: Office for National Statistics, via Youth Futures Foundation.</summary>
   </entry>
   <entry>
     <title>Sign Language Act (Northern Ireland) becomes law</title>
@@ -155,10 +190,10 @@
   </entry>
   <entry>
     <title>Social media ban for under 16s announced</title>
-    <link href="https://www.gov.uk/"/>
+    <link href="https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back"/>
     <id>https://github.com/cyberdudeuk/uk-youth-parliament-amplify#news-2026-06-15-safety</id>
     <updated>2026-06-15T00:00:00Z</updated>
-    <summary>The Government announced that major social media platforms will be barred from serving under 16s, with livestreaming banned for under 16s and stranger contact blocked by default for under 17s. Regulations are due before Christmas 2026, to apply from spring 2027. Campaigners under 16 should plan to work through MYPs, school councils and adult allies rather than personal accounts. Source: UK Government announcement, widely reported (Reuters, BBC).</summary>
+    <summary>The Government announced that major social media platforms will be barred from serving under 16s. The rules followed on 8 December 2026: see the update of that date. Source: GOV.UK.</summary>
   </entry>
   <entry>
     <title>New minimum wage rates in force</title>

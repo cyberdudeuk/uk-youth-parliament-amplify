@@ -1,6 +1,6 @@
 {
  "title": "What's new",
- "checked": "2026-11-16",
+ "checked": "2026-12-31",
  "review_days": 30,
  "categories": {
   "law": "Law & Parliament",
@@ -12,20 +12,59 @@
  },
  "items": [
   {
+   "date": "2026-12-16",
+   "cat": "law",
+   "title": "Votes at 16 Bill finishes Lords committee stage",
+   "body": "Peers finished checking the Representation of the People Bill line by line on 16 December 2026. Report stage in the Lords is next, with no date announced yet. It is not yet law, so the voting age for UK Parliament elections is still 18.",
+   "url": "https://bills.parliament.uk/bills/4080/stages",
+   "source": "UK Parliament, Bills (next stage); committee end date from Parallel Parliament's sitting list",
+   "provenance": "S",
+   "status": "In the Lords"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "safety",
+   "title": "Rules to raise the social media age to 16 laid in Parliament",
+   "body": "The Government laid regulations that would stop under 16s from holding accounts on social media services from 26 May 2027, with stronger age checks. Both Houses still have to approve them. Under 16s will still be able to use educational, music and messaging apps. Campaigners under 16 should plan to work through MYPs, school councils and adult allies.",
+   "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+   "source": "GOV.UK, Department for Digital, Culture, Media and Sport",
+   "provenance": "V",
+   "status": "Not yet law"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "data",
+   "title": "959,000 young people not earning or learning",
+   "body": "The ONS estimates that 959,000 16 to 24 year olds (12.7%) were NEET in July to September 2026: 22,000 fewer than the quarter before, but 17,000 more than a year earlier. It is a survey estimate, so short-term changes need care.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026",
+   "source": "Office for National Statistics",
+   "provenance": "V"
+  },
+  {
+   "date": "2026-11-17",
+   "cat": "strategy",
+   "title": "Final report on young people and work published",
+   "body": "Alan Milburn's review published its final report. The Government said it will offer every young person at risk of being NEET a route into education, training or work, and publish detailed proposals in a White Paper in early 2027.",
+   "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/hcws479",
+   "source": "UK Parliament, written statement HCWS479",
+   "provenance": "V",
+   "status": "White Paper due early 2027"
+  },
+  {
    "date": "2026-11-23",
    "cat": "voice",
    "title": "UK Parliament Week, 23 to 29 November 2026",
-   "body": "Parliament's annual week of democracy activity, with free kits for schools, youth groups and adults. Amplify plans to launch on its first day.",
-   "url": "https://learning.parliament.uk/en/uk-parliament-week/",
-   "source": "UK Parliament Education",
+   "body": "Parliament's annual week of democracy activity, with free kits for schools, youth groups and adults. The next one is 22 to 28 November 2027.",
+   "url": "https://www.ukparliamentweek.org/en/",
+   "source": "UK Parliament Week",
    "provenance": "S",
-   "status": "Coming up"
+   "status": "Finished"
   },
   {
    "date": "2026-11-02",
    "cat": "law",
    "title": "Votes at 16 Bill reaches Lords committee stage",
-   "body": "The House of Lords began its Committee of the Whole House on the Representation of the People Bill on 2 November 2026, with a second day on 4 November and six days provisionally allocated. Peers can now propose changes line by line. It is not yet law.",
+   "body": "The House of Lords began line-by-line scrutiny of the Representation of the People Bill on 2 November 2026. It finished this stage on 16 December.",
    "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-2-november-2026",
    "source": "Hansard Society, Parliament Matters Bulletin; confirm each stage on Parliament's bill page",
    "provenance": "S"
@@ -34,7 +73,7 @@
    "date": "2026-11-03",
    "cat": "data",
    "title": "MPs debate the review of young people and work",
-   "body": "A review of young people and work commissioned by the Work and Pensions Secretary (the Milburn review) published its interim report in May 2026: nearly one million 16 to 24 year olds in the UK are NEET, 957,000 at the end of 2025. MPs debated it in Westminster Hall on 3 November 2026. The final report is due later in 2026.",
+   "body": "A review of young people and work commissioned by the Work and Pensions Secretary (the Milburn review) published its interim report in May 2026. MPs debated it in Westminster Hall on 3 November 2026. The final report followed on 17 November.",
    "url": "https://assets.publishing.service.gov.uk/media/6a16f4f0c7335e2ca6daabf3/young-people-and-work-interim-report-large-print.pdf",
    "source": "Young People and Work interim report (GOV.UK); Hansard",
    "provenance": "S"
@@ -72,17 +111,17 @@
    "date": "2026-06-15",
    "cat": "safety",
    "title": "Social media ban for under 16s announced",
-   "body": "The Government announced that major social media platforms will be barred from serving under 16s, with livestreaming banned for under 16s and stranger contact blocked by default for under 17s. Regulations are due before Christmas 2026, to apply from spring 2027. Campaigners under 16 should plan to work through MYPs, school councils and adult allies rather than personal accounts.",
-   "url": "https://www.gov.uk/",
-   "source": "UK Government announcement, widely reported (Reuters, BBC)",
+   "body": "The Government announced that major social media platforms will be barred from serving under 16s. The rules followed on 8 December 2026: see the update of that date.",
+   "url": "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back",
+   "source": "GOV.UK",
    "provenance": "S",
-   "status": "Announced, from spring 2027"
+   "status": "Rules now laid"
   },
   {
    "date": "2026-08-27",
    "cat": "data",
    "title": "981,000 young people not earning or learning",
-   "body": "Official estimates show around 981,000 16 to 24 year olds were NEET in April to June 2026, down from 1,012,000 in January to March, the highest since 2013.",
+   "body": "Official estimates show around 981,000 16 to 24 year olds were NEET in April to June 2026, down from 1,012,000 in January to March, the highest since 2013. A newer estimate came out on 26 November 2026.",
    "url": "https://youthfuturesfoundation.org/",
    "source": "Office for National Statistics, via Youth Futures Foundation",
    "provenance": "S"

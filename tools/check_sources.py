@@ -122,6 +122,18 @@ def c7(d):
     return bad
 
 
+def c10(d, today):
+    """D50: nothing that has finished is shown as still to come."""
+    bad = [f"C10 update '{x['title']}' of {x['date']} still says {x['status']}" for x in d["latest.json"]["items"]
+           if x.get("status") == "Coming up" and days(x["date"], today) > 0]
+    ev = d["launch.json"]["event"]
+    if ev.get("end") and days(ev["end"], today) > 0 and not ev.get("after"):
+        bad.append(f"C10 launch.json: {ev['name']} ended on {ev['end']} but event.after does not say what is next")
+    bad += [f"C10 release {r['version']} is still 'Planned launch' after {r['date']}" for r in d["changelog.json"]["releases"]
+            if r["status"] == "Planned launch" and days(r["date"], today) > 0]
+    return bad
+
+
 def c9(d, page):
     ig = d["integrity.json"]; got = {x["screen"]: x for x in ig["screens"]}; bad = []
     ids = re.findall(r'\["([a-z0-9]+)", "[^"]+", "(?:dot|ring|sq|dia|bar|tri)", \d+', page)
@@ -169,11 +181,11 @@ if __name__ == "__main__":
     a = ap.parse_args(); today = datetime.date.fromisoformat(a.today)
     d = load(); t = texts_all()
     page = t.get("site/index.html", "")
-    bad = c1(d) + c2(d) + c3(d, today) + c4(t) + c5(d) + c6(d) + c7(d) + c9(d, page)
+    bad = c1(d) + c2(d) + c3(d, today) + c4(t) + c5(d) + c6(d) + c7(d) + c9(d, page) + c10(d, today)
     bad += [f"C1 data/{f} carries an email address" for f, s in t.items() if f.startswith("data/") and EMAIL.search(s)]
     if a.online: bad += c8(d, a.report)
     n = len(d["youth-sources.json"]["sources"])
-    print(f"amplify content: {n} sources, {len(d['latest.json']['items'])} updates, as of {today}, C1-C9 problems: {len(bad)}")
+    print(f"amplify content: {n} sources, {len(d['latest.json']['items'])} updates, as of {today}, C1-C10 problems: {len(bad)}")
     if bad:
         print("\n".join(bad[:60])); sys.exit(1)
 
@@ -196,4 +208,7 @@ if __name__ == "__main__":
     x = copy.deepcopy(d); x["youth-sources.json"]["sources"] = [s for s in x["youth-sources.json"]["sources"] if s["id"] != "lifeline"]; expect("C7", c7(x))  # D49
     x = copy.deepcopy(d); x["integrity.json"]["screens"] = [y for y in x["integrity.json"]["screens"] if y["screen"] != "pledge"]; expect("C9", c9(x, page))
     x = copy.deepcopy(d); next(y for y in x["integrity.json"]["screens"] if y["screen"] == "prof")["class"] = "Sourced"; expect("C9", c9(x, page))
+    x = copy.deepcopy(d); x["latest.json"]["items"].append({"title": "Old event", "date": "2026-11-23", "status": "Coming up"}); expect("C10", c10(x, today))  # D50
+    x = copy.deepcopy(d); x["launch.json"]["event"].pop("after"); expect("C10", c10(x, today))                                                              # D50
+    x = copy.deepcopy(d); x["changelog.json"]["releases"][0]["status"] = "Planned launch"; expect("C10", c10(x, today))                                     # D50
     sys.exit(1 if fails else 0)

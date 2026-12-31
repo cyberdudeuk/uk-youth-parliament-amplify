@@ -2,9 +2,19 @@
 
 Generated from `data/changelog.json` by `tools/make_docs.py`. The portal shows the same log on its Release log screen, and flags each new (NEW) or changed (UPD) screen in the drawer and on the screen itself.
 
-## 1.0.0 · 2026-11-23 · Planned launch
+## 1.0.0 · 2026-11-23 · Not yet released
 
-**Launch at UK Parliament Week 2026.** Public launch planned for the first day of UK Parliament Week (23 to 29 November 2026), subject to the owner's decision to share it.
+**Version 1.0.0.** Planned for UK Parliament Week 2026. Amplify opened to the public as a release candidate instead; the owner decides when it becomes 1.0.0.
+
+## 1.0.0-rc.12 · 2026-12-31 · Release candidate
+
+**Content brought up to date for the new year.** The votes at 16 Bill, the under-16 social media rules, the latest NEET figures and the final report on young people and work are all up to date, and nothing that has finished is shown as still to come.
+
+- **NEW** `latest`: Four updates: votes at 16 finishes Lords committee stage, the social media age rules, 959,000 young people NEET, and the final Milburn report.
+- **CHANGED** `launch`: UK Parliament Week 2026 is over, so this screen now says what happened, what is next and which activities work all year (D50).
+- **CHANGED** `numbers`: NEET figures now cover July to September 2026, from the ONS release of 26 November.
+- **CHANGED** `civic`: The votes at 16 Bill's stage and the May 2027 elections are rechecked, including that votes at 16 will not be in place for the Northern Ireland elections.
+- **CHANGED** `care`: The planned start of the under-16 social media rules is now a date: 26 May 2027, if Parliament approves them.
 
 ## 1.0.0-rc.11 · 2026-12-24 · Release candidate
 

@@ -9,7 +9,7 @@
    "@type": "skos:ConceptScheme",
    "dcterms:title": "Amplify glossary and thesaurus",
    "dcterms:modified": "2026-11-17",
-   "dcterms:identifier": "AMP-20261224-a8d6c7f2"
+   "dcterms:identifier": "AMP-20261231-61764d17"
   },
   {
    "@id": "https://github.com/cyberdudeuk/uk-youth-parliament-amplify/blob/main/docs/glossary.md#myp",
@@ -239,7 +239,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "The law requiring online services to protect children, including checking ages for some content. Further rules for under 16s on social media are due to apply from spring 2027.",
+    "@value": "The law requiring online services to protect children, including checking ages for some content. Further rules for under 16s on social media are due to apply from 26 May 2027, if Parliament approves them.",
     "@language": "en-GB"
    },
    "skos:inScheme": {
@@ -632,7 +632,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "An annual week of events about democracy for young people across the UK. Amplify launches during it, 23 to 29 November 2026.",
+    "@value": "An annual week of events about democracy for young people across the UK. The next one is 22 to 28 November 2027.",
     "@language": "en-GB"
    },
    "skos:inScheme": {

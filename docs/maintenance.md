@@ -12,7 +12,7 @@ ever collects any, it becomes G4 and needs a data protection impact assessment f
 
 | Routine | What it does | Where it runs | Where it reports |
 |---|---|---|---|
-| Self-verification | `check_repo.py` (R1–R6), `check_site.py` (S1–S11), `check_sources.py` (C1–C9), `check_browser.py` (W1–W4); each check proved by a deliberate break | Every push and pull request (CI) | The pull request's checks |
+| Self-verification | `check_repo.py` (R1–R6), `check_site.py` (S1–S11), `check_sources.py` (C1–C10), `check_browser.py` (W1–W4); each check proved by a deliberate break | Every push and pull request (CI) | The pull request's checks |
 | Self-repair | `site/` and `CHANGELOG.md` are regenerated from `app/` and `data/`; a transform that no longer matches the design stops the build rather than half-applying | `tools/build_site.py` | Build output |
 | Self-assessment | Accessibility (axe-core) against a baseline that may only shrink; overflow at 360 px and 1440 px; content-integrity classes for every screen | CI and weekly | Checks; Portal health screen |
 | Self-reporting | The Portal health screen computes freshness, provenance and status every time it opens; the weekly workflow updates one "Portal health" issue | In the page; weekly on GitHub | Portal health screen; the health issue |

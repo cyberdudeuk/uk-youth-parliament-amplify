@@ -1,6 +1,6 @@
 {
  "title": "Registers",
- "checked": "2026-12-24",
+ "checked": "2026-12-31",
  "defects": [
   {
    "id": "D1",
@@ -393,6 +393,14 @@
    "root_cause": "Nothing checked which nations a helpline serves, and the weekly upkeep task stopped opening pull requests after 29 November 2026.",
    "fix": "NHS 111 now covers England, Scotland and Wales; Lifeline is added for Northern Ireland; every helpline was re-read at its own service or an official page. C7 now fails if Northern Ireland has no 24-hour crisis line of its own, or if NHS 111 is listed for Northern Ireland.",
    "check": "C7, C3"
+  },
+  {
+   "id": "D50",
+   "found": "2026-12-31",
+   "what": "What's new still showed UK Parliament Week as coming up a month after it ended, the launch screen still described launch day as ahead, and the NEET figure, the under-16 social media rules and the votes at 16 Bill were each one step behind.",
+   "root_cause": "Nothing compared an event's date with its status. The weekly upkeep task, which reviews this content, has opened no pull request since 29 November 2026.",
+   "fix": "All seven overdue content files were reviewed against current official pages. The review covered dates, figures, Bill stages, elections and links that can change; fixed legal ages were not re-read page by page, so those sources keep their 17 November date.",
+   "check": "C10, C3"
   }
  ],
  "open": [
@@ -428,7 +436,7 @@
   },
   {
    "id": "O8",
-   "what": "Revise the Toolkit's social media assets for under 16s before the ban applies in spring 2027.",
+   "what": "Revise the Toolkit's social media assets for under 16s before the new rules apply on 26 May 2027, if Parliament approves them.",
    "who": "Maintainer, with UKYP input"
   },
   {
@@ -454,6 +462,11 @@
   {
    "id": "O18",
    "what": "The cookie-free totals counter is built and switched off (REQ-37, 20 Nov 2026). To switch it on, the owner: (1) creates a Supabase project in eu-west-2 used for nothing else; (2) runs docs/counter/schema.sql; (3) reads sections 5 and 6 of docs/dpia-totals-counter.md and signs it off; (4) puts the project URL and publishable key in data/counter.json with status on, then rebuilds and publishes. S25 refuses an endpoint without a signed-off DPIA. Review the counter on 28 Feb 2027.",
+   "who": "Owner"
+  },
+  {
+   "id": "O19",
+   "what": "Decide when Amplify moves from release candidate to version 1.0.0. It has been public since November 2026, but G06 (a safeguarding lead) is still open, and research and ambassador sign-ups stay paused until it is settled.",
    "who": "Owner"
   }
  ],
