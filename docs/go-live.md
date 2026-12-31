@@ -2,7 +2,7 @@
 
 Generated from `data/readiness.json` by `tools/make_docs.py`; edit that, not this file. The portal shows the same content on its Go-live readiness screen.
 
-What must be true before Amplify goes public at UK Parliament Week, what has been tested and how, what is still open and who must act, and the self-routines that keep it right once it is live. Must items block the public launch; Should and Could items do not, but are tracked.
+What must be true for Amplify to be public, what has been tested and how, what is still open and who must act, and the self-routines that keep it right once it is live. Must items block the public launch; Should and Could items do not, but are tracked.
 
 **Verdict:** not ready to go public yet: 2 Must gates open (G06, G16).
 

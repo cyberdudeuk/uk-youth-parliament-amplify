@@ -36,7 +36,7 @@
   "trust": [["shield-check", "This page is about keeping people safe."], ["users", "It has rules for different ages."], ["accessibility", "It covers sign languages and every voice."]],
   "health": [["activity", "This page checks the portal is working."], ["clock", "It shows what is out of date."], ["bug", "It shows problems still being fixed."]],
   "about": [["info", "This page says who made Amplify and why."], ["target", "It says what Amplify wants to achieve."], ["users", "It is a project for young people."]],
-  "launch": [["rocket", "This page is about launching Amplify."], ["calendar-range", "The launch is in UK Parliament Week, 23 to 27 November 2026."], ["megaphone", "It has links you can share."]],
+  "launch": [["rocket", "This page is about UK Parliament Week."], ["calendar-range", "The next UK Parliament Week is 22 to 28 November 2027."], ["megaphone", "It has links you can share."]],
   "communities": [["users", "This page lists groups where young people meet."], ["map", "There are youth councils, parliaments and clubs."], ["search", "Find a group near you."]],
   "media": [["newspaper", "This page is for people writing about Amplify."], ["info", "It has facts with sources."], ["palette", "It has pictures you are allowed to use."]],
   "help": [["circle-help", "This page helps you use the portal."], ["book-open-check", "It has a manual and short guides."], ["messages-square", "It answers common questions."]],

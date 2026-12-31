@@ -5,10 +5,10 @@
  "spotlight": [
   {
    "kind": "Launch",
-   "title": "Launching at UK Parliament Week",
-   "body": "Amplify plans to launch on 23 November 2026, the first day of UK Parliament Week, with activities for schools and youth groups.",
+   "title": "Activities from UK Parliament Week",
+   "body": "Amplify opened to the public for UK Parliament Week 2026. Its activities for schools and youth groups work at any time of year.",
    "screen": "launch",
-   "cta": "See the launch plan",
+   "cta": "See the activities",
    "art": "empowerment.svg"
   },
   {
@@ -60,7 +60,7 @@
    "src": "UK Parliament petitions (snapshot 1 October 2026)"
   },
   {
-   "f": "UK Parliament Week 2026 runs from 23 to 29 November.",
+   "f": "The next UK Parliament Week runs from 22 to 28 November 2027.",
    "src": "UK Parliament Education"
   },
   {

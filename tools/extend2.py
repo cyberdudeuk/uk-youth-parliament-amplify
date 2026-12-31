@@ -43,7 +43,7 @@ LOGIC2 = r'''
     // launch countdown
     const start = ln.event.start ? Date.parse(ln.event.start + "T00:00:00Z") : NaN, end = ln.event.end ? Date.parse(ln.event.end + "T23:59:59Z") : NaN, now = Date.now();
     const daysTo = isNaN(start) ? null : Math.ceil((start - now) / 864e5);
-    const lnState = isNaN(start) ? "" : now < start ? (daysTo === 1 ? "1 day to go" : daysTo + " days to go") : now <= end ? "Happening this week" : "Launched";
+    const lnState = isNaN(start) ? "" : now < start ? (daysTo === 1 ? "1 day to go" : daysTo + " days to go") : now <= end ? "Happening this week" : ln.event.after || "Finished";
     return {
       sHome: s.screen === "home", hmWhat: hm.what || "", hmFor: hm.for || "", hmSteps: (hm.steps || []).map((x, i) => ({ t: x.t, d: x.d, n: String(i + 1) })),
       hmTiles: (hm.tiles || []).map((x) => ({ label: label(x.id), d: x.d, go: () => this.setState({ screen: x.id }), icon: this.ampIcon(({ hub: "megaphone", sources: "book-open-check", care: "heart-handshake", help: "compass", trust: "shield-check", feedback: "messages-square", latest: "newspaper", about: "info" })[x.id] || "layers", "oklch(var(--t3) 0.16 175)", 24) })),
@@ -75,7 +75,7 @@ LOGIC2 = r'''
       hpQuick: hp.quickstart.map((t, i) => ({ t, n: String(i + 1) })), hpManual: hp.manual, hpAdopt: hp.adoption.map((a) => ({ who: a.who, steps: a.steps.map((t) => ({ t })) })),
       hpTut: hp.tutorials.map((t) => ({ title: t.title, steps: t.steps.map((x, i) => ({ t: x, n: String(i + 1) })), go: () => this.setState({ screen: t.screen }), cta: "Start on " + label(t.screen) })),
       hpTours: Object.keys(this.TOURS).map((k) => ({ label: this.TOURS[k].label, meta: this.TOURS[k].steps.length + " steps", go: () => this.setState({ tour: k, screen: this.TOURS[k].steps[0][0], tourAt: 0 }) })),
-      lnName: ln.event.name || "UK Parliament Week", lnDates: ln.event.start ? this.ampDate(ln.event.start) + " to " + this.ampDate(ln.event.end) : "", lnState, lnUrl: ln.event.url || "#",
+      lnHead: isNaN(end) || now <= end ? "Launching at " + (ln.event.name || "UK Parliament Week") : "UK Parliament Week and Amplify", lnPlanHead: isNaN(end) || now <= end ? "The launch plan" : "What happened, and what is next", lnName: ln.event.name || "UK Parliament Week", lnDates: ln.event.start ? this.ampDate(ln.event.start) + " to " + this.ampDate(ln.event.end) : "", lnState, lnUrl: ln.event.url || "#",
       lnWhy: ln.why || "", lnNote: ln.note || "", lnPlan: ln.plan, lnActs: ln.activities.map((a) => ({ title: a.title, what: a.what, go: () => this.setState({ screen: a.screen }), cta: "Open " + label(a.screen) })),
       lnDays: daysTo !== null && daysTo > 0 ? String(daysTo) : "0", lnShowDays: daysTo !== null && daysTo > 0,
       lnHubShow: s.screen === "hub" && !!ln.event.start && now <= end, goLaunch: () => this.setState({ screen: "launch" }),
@@ -289,7 +289,7 @@ SCREENS2 = f'''
         <div class="amp-screen" style="display: flex; flex-direction: column; gap: 16px;">
           <div>
             <div style="{EYEBROW} color: oklch(var(--t3) 0.16 70);"><span aria-hidden="true" style="{{{{ icLaunch }}}}"></span>Help &amp; get involved</div>
-            <h1 style="{H1}">Launching at {{{{ lnName }}}}</h1>
+            <h1 style="{H1}">{{{{ lnHead }}}}</h1>
             <p style="{LEDE}">{{{{ lnWhy }}}}</p>
           </div>
           <div class="amp-card" style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; border-radius: 24px; padding: 22px 24px; border: 1px solid oklch(var(--t2) 0.16 70 / 0.55); background: linear-gradient(130deg, oklch(var(--t1) 0.16 70 / 0.24), oklch(var(--t1) 0.16 25 / 0.1));">
@@ -298,13 +298,13 @@ SCREENS2 = f'''
               <a href="{{{{ lnUrl }}}}" target="_blank" rel="noopener" style="{LINK} margin-top: 8px;">About UK Parliament Week and its free kits<span aria-hidden="true" style="{{{{ icExt }}}}"></span><span class="amp-sr"> (opens in a new tab)</span></a></div>
           </div>
           <section aria-labelledby="amp-plan" style="{PANEL}">
-            <h2 id="amp-plan" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">The launch plan</h2>
+            <h2 id="amp-plan" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">{{{{ lnPlanHead }}}}</h2>
             <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px;">
               <sc-for list="{{{{ lnPlan }}}}" as="p" hint-placeholder-count="4"><li style="display: grid; grid-template-columns: minmax(120px, 170px) minmax(0, 1fr); gap: 12px; font-size: 13.5px; line-height: 1.5;"><span style="font-weight: 800; color: oklch(var(--t4) 0.14 70);">{{{{ p.when }}}}</span><span>{{{{ p.what }}}}</span></li></sc-for>
             </ol>
           </section>
           <section aria-labelledby="amp-acts">
-            <h2 id="amp-acts" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">Activities for schools and youth groups during the week</h2>
+            <h2 id="amp-acts" style="margin: 0 0 12px; font-size: 18px; font-weight: 800;">Activities for schools and youth groups</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 14px;">
               <sc-for list="{{{{ lnActs }}}}" as="a" hint-placeholder-count="4">
                 <div class="amp-card" style="{PANEL} display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 15.5px; font-weight: 800;">{{{{ a.title }}}}</h3><p style="margin: 0; font-size: 13.5px; line-height: 1.55;">{{{{ a.what }}}}</p><div style="margin-top: auto;">{btn("a.go", "{{ a.cta }}")}</div></div>

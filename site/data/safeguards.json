@@ -12,7 +12,7 @@
   {
    "id": "1417",
    "name": "Young people aged 14 to 17",
-   "need": "Campaign skills without exposing themselves; the under-16 social media ban from spring 2027.",
+   "need": "Campaign skills without exposing themselves; the under-16 social media ban planned from 26 May 2027.",
    "how": "Toolkit, Academy and Safeguarding screens; the parents' guidance and What's new on the under-16 social media ban."
   },
   {
@@ -38,7 +38,7 @@
   "Amplify asks for no account and no contact details. The pledge form has an optional name or initials box: whatever is typed there, and any settings, are saved only in this browser on this device and never sent. On a shared or school computer, leave the name blank or use 'Clear my pledges from this device' on the Pledge screen when you finish.",
   "If your child is under 13, they can pledge without giving any name. A pledge stays on the device they used and is never sent; on a shared computer, they can clear it with Clear my pledges from this device.",
   "Talk through who will see a campaign post before it goes out. Public campaigning can attract abuse; the Safeguarding screen has the steps to take.",
-  "From spring 2027 under 16s are due to be barred from major social media. Help them campaign through their MYP, school council and adults like you instead.",
+  "From 26 May 2027 under 16s are due to be barred from holding social media accounts, if Parliament approves the rules. Help them campaign through their MYP, school council and adults like you instead.",
   "If you are worried about a child, the NSPCC Helpline (0808 800 5000) advises adults; for an online sexual approach, report to CEOP.",
   "To back them: help them register to vote when they are old enough, sign petitions yourself, and write to your MP alongside them."
  ],
@@ -84,13 +84,13 @@
   },
   {
    "id": "u16",
-   "name": "Under-16 social media ban (announced June 2026, due spring 2027)",
+   "name": "Under-16 social media ban (rules laid December 2026, due 26 May 2027)",
    "owner": "UK Government",
    "nations": [
     "UK"
    ],
    "kind": "Policy",
-   "url": "https://www.gov.uk/",
+   "url": "https://www.gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum",
    "provenance": "S",
    "how": "Amplify is not in scope: the Government has described the ban as covering user-to-user platforms whose purpose is social interaction, with posting and algorithms, and Amplify has none of these. For campaigning, the age table on this screen says when an adult, an MYP or a school should post on a young person's behalf. The Toolkit's social assets are still to be revised (open item O8).",
    "status": "Partly met"
@@ -398,10 +398,10 @@
    {
     "what": "Campaign on major social media",
     "u13": "An adult or your MYP posts for you",
-    "a1315": "From spring 2027: an adult, your MYP or your school posts for you",
+    "a1315": "From 26 May 2027: an adult, your MYP or your school posts for you",
     "a1617": "Yourself",
     "a18": "Yourself",
-    "why": "The announced under-16 ban is due to apply from spring 2027; platforms already set their own minimum ages, usually 13.",
+    "why": "The under-16 ban is due to apply from 26 May 2027, if Parliament approves it; platforms already set their own minimum ages, usually 13.",
     "provenance": "S"
    },
    {

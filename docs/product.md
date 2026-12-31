@@ -2,7 +2,7 @@
 
 Generated from `data/product.json` by `tools/make_docs.py`; edit that, not this file. The portal shows the same content on its Product & roadmap screen.
 
-Last checked 2026-11-17, reviewed every 30 days.
+Last checked 2026-12-31, reviewed every 30 days.
 
 ## Vision
 
@@ -64,8 +64,8 @@ Constraints:
 
 ### Now
 
-- Launch at UK Parliament Week (23 to 29 November 2026) (REQ-01, REQ-13)
-- Owner decisions before going public: safeguarding lead and sign-off (merge, propriety and sharing decided) (REQ-25)
+- Decide when to move from release candidate to version 1.0.0 (REQ-01, REQ-13)
+- Owner decision still open: a safeguarding lead, before any research or ambassador sign-ups (REQ-25)
 
 ### Next
 

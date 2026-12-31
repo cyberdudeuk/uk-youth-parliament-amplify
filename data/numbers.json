@@ -86,10 +86,10 @@
   },
   {
    "id": "neet26",
-   "label": "ONS: Young people not in education, employment or training (NEET), UK: August 2026",
-   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/august2026",
+   "label": "ONS: Young people not in education, employment or training (NEET), UK: November 2026",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026",
    "provenance": "V",
-   "checked": "2026-11-17"
+   "checked": "2026-12-31"
   },
   {
    "id": "hbai25",
@@ -208,9 +208,9 @@
    ]
   },
   {
-   "v": "981,000",
-   "t": "16 to 24 year olds not in education, employment or training: 13.0%",
-   "where": "UK, April to June 2026",
+   "v": "959,000",
+   "t": "16 to 24 year olds not in education, employment or training: 12.7%",
+   "where": "UK, July to September 2026",
    "src": [
     "neet26"
    ]
@@ -400,13 +400,13 @@
    "tab": "stage",
    "type": "kpi",
    "h": "Out of work and learning, UK",
-   "where": "UK, April to June 2026",
+   "where": "UK, July to September 2026",
    "src": [
     "neet26"
    ],
-   "v": "981,000",
-   "says": "13.0% of all 16 to 24 year olds, up 30,000 on a year before. 393,000 of them were looking for work; the rest were not, often because of ill health or caring.",
-   "care": "The next estimate is due on 26 November 2026, so this number will change soon."
+   "v": "959,000",
+   "says": "12.7% of all 16 to 24 year olds, up 17,000 on a year before. 363,000 of them were unemployed and looking for work; 596,000 were not.",
+   "care": "This is a survey estimate, so short-term changes need care. The next one is due on 25 February 2027."
   },
   {
    "tab": "money",

@@ -1,16 +1,50 @@
 {
  "title": "Release log",
- "checked": "2026-11-17",
+ "checked": "2026-12-31",
  "review_days": 30,
- "current": "1.0.0-rc.11",
+ "current": "1.0.0-rc.12",
  "releases": [
   {
    "version": "1.0.0",
    "date": "2026-11-23",
-   "status": "Planned launch",
-   "title": "Launch at UK Parliament Week 2026",
-   "summary": "Public launch planned for the first day of UK Parliament Week (23 to 29 November 2026), subject to the owner's decision to share it.",
+   "status": "Not yet released",
+   "title": "Version 1.0.0",
+   "summary": "Planned for UK Parliament Week 2026. Amplify opened to the public as a release candidate instead; the owner decides when it becomes 1.0.0.",
    "entries": []
+  },
+  {
+   "version": "1.0.0-rc.12",
+   "date": "2026-12-31",
+   "status": "Release candidate",
+   "title": "Content brought up to date for the new year",
+   "summary": "The votes at 16 Bill, the under-16 social media rules, the latest NEET figures and the final report on young people and work are all up to date, and nothing that has finished is shown as still to come.",
+   "entries": [
+    {
+     "screen": "latest",
+     "kind": "NEW",
+     "what": "Four updates: votes at 16 finishes Lords committee stage, the social media age rules, 959,000 young people NEET, and the final Milburn report."
+    },
+    {
+     "screen": "launch",
+     "kind": "CHANGED",
+     "what": "UK Parliament Week 2026 is over, so this screen now says what happened, what is next and which activities work all year (D50)."
+    },
+    {
+     "screen": "numbers",
+     "kind": "CHANGED",
+     "what": "NEET figures now cover July to September 2026, from the ONS release of 26 November."
+    },
+    {
+     "screen": "civic",
+     "kind": "CHANGED",
+     "what": "The votes at 16 Bill's stage and the May 2027 elections are rechecked, including that votes at 16 will not be in place for the Northern Ireland elections."
+    },
+    {
+     "screen": "care",
+     "kind": "CHANGED",
+     "what": "The planned start of the under-16 social media rules is now a date: 26 May 2027, if Parliament approves them."
+    }
+   ]
   },
   {
    "version": "1.0.0-rc.11",

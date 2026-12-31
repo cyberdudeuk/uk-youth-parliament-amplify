@@ -70,7 +70,7 @@ LOGIC3 = r'''
 def share_block(list_name, title):
     return f'''<section aria-label="{title}" style="{PANEL}">
               <h2 style="margin: 0 0 6px; font-size: 16px; font-weight: 800;">{title}</h2>
-              <p style="margin: 0 0 12px; {SMALL}">These open another service only when you choose one. Each has its own terms, privacy rules and minimum age; social media and messaging apps are for adults and allies sharing on a young person's behalf, especially under 16s from spring 2027.</p>
+              <p style="margin: 0 0 12px; {SMALL}">These open another service only when you choose one. Each has its own terms, privacy rules and minimum age; social media and messaging apps are for adults and allies sharing on a young person's behalf, especially under 16s from 26 May 2027.</p>
               <div style="display: flex; flex-wrap: wrap; gap: 8px;">
                 <sc-for list="{{{{ {list_name} }}}}" as="x" hint-placeholder-count="5"><a href="{{{{ x.href }}}}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border-radius: 999px; padding: 8px 14px; border: 1px solid rgb(var(--film-rgb) / 0.2); font-size: 13px; font-weight: 700;">{{{{ x.label }}}}<span aria-hidden="true" style="{{{{ icExt }}}}"></span><span class="amp-sr"> (opens in a new tab)</span></a></sc-for>
                 <button type="button" onClick="{{{{ copyLink }}}}" style="min-height: 40px; border-radius: 999px; padding: 8px 14px; border: 1px solid oklch(var(--t2) 0.16 145 / 0.7); background: transparent; color: rgb(var(--ink-rgb)); font-size: 13px; font-weight: 700; cursor: pointer;">{{{{ copyLinkLabel }}}}</button>

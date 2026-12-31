@@ -1,6 +1,6 @@
 {
  "title": "Content integrity",
- "checked": "2026-11-17",
+ "checked": "2026-12-31",
  "review_days": 30,
  "classes": {
   "Sourced": "Facts taken from named official or voluntary-sector sources, each linked and dated.",
@@ -109,7 +109,7 @@
   {
    "screen": "care",
    "class": "Sourced",
-   "why": "Helplines re-checked on 15 November 2026 against each service's own site."
+   "why": "Helplines re-checked on 24 December 2026 against each service's own site."
   },
   {
    "screen": "graph",
